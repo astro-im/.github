@@ -21,10 +21,10 @@ AstroIM is self-hostable instant messaging infrastructure for teams that need to
 - [IM 架构实战全书](https://github.com/astro-im/im-architecture-playbook)（16 合集，168 篇）
 - [Telegram @AstCloud](https://t.me/AstCloud)
 
-## 用它做成的项目 / Built with AstroIM
+## 参考项目 / Reference Projects
 
-- [astroim-sdk](https://github.com/astro-im/astroim-sdk)：Web、Node、React Native 的公开 SDK。把仓库里的一句话发给编程助手，就能按规范接上收发消息。
-- [Misto · 奇点俱乐部](https://github.com/astro-im/misto)：兴趣社群 Web 客户端，频道、私聊和语音房跑在 AstroIM 上。
+- [astroim-sdk](https://github.com/astro-im/astroim-sdk)：Web、Node 与 React Native 公开 SDK，附一句话接入规范。
+- [Misto · 奇点俱乐部](https://github.com/astro-im/misto)：基于 AstroIM 的兴趣社群 Web 客户端，覆盖频道、私聊与语音房。
 
 ## 笔记与联系 / Notes and contact
 
